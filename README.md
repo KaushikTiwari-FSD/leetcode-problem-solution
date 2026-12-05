@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0303-range-sum-query-immutable) |
+| [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0739-daily-temperatures) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0169-majority-element) |
+| [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -154,12 +156,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## String Matching

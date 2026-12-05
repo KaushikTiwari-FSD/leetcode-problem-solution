@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0771-jewels-and-stones](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0796-rotate-string) |
+| [1021-remove-outermost-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0739-daily-temperatures) |
+| [1021-remove-outermost-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Enumeration
 |  |

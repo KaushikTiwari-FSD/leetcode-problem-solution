@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0303-range-sum-query-immutable) |
 | [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0739-daily-temperatures) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0832-flipping-an-image) |
 | [1920-build-array-from-permutation](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/KaushikTiwari-FSD/leetcode-problem-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
